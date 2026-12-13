@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090914">
+<title>เว็บกลาง มิกแม็ก | MIKMAK MIDDLEMAN</title>
+<style>
+:root{--bg:#090914;--panel:#121326;--panel2:#171a32;--line:rgba(255,255,255,.09);--text:#f7f7ff;--muted:#a5a7c3;--purple:#9b72ff;--blue:#5c9dff;--cyan:#62e6ef;--green:#51dfad}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,rgba(106,74,210,.25),transparent 38%),radial-gradient(ellipse at 0% 40%,rgba(48,103,190,.12),transparent 32%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.nav{position:sticky;top:0;z-index:10;background:rgba(9,9,20,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.4px}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,var(--purple),var(--blue));display:grid;place-items:center;box-shadow:0 6px 24px #7956df55;font-size:19px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:700}.links{display:flex;gap:25px;color:#c5c6dc;font-size:13px}.links a:hover{color:white}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px}.hero{padding:82px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #9b72ff55;border-radius:99px;background:#9b72ff12;color:#c7b5ff;font-size:12px;font-weight:700}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}h1{font-size:clamp(38px,6vw,66px);line-height:1.08;letter-spacing:-2px;margin:20px 0 17px}.grad{background:linear-gradient(95deg,#c7a8ff,#72c8ff 65%,#74f0e3);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);max-width:570px;font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:13px;border:1px solid var(--line);font-weight:750;font-size:13px;cursor:pointer;transition:.2s}.primary{background:linear-gradient(110deg,#8c62ed,#4e8df0);border:0;box-shadow:0 10px 28px #7655df44}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.secondary{background:#ffffff08}.hero-card{padding:25px;border:1px solid #9b72ff38;border-radius:24px;background:linear-gradient(145deg,#1b1a36,#101426 70%);box-shadow:0 25px 80px #0008;position:relative;overflow:hidden}.hero-card:before{content:"";position:absolute;width:220px;height:220px;right:-90px;top:-100px;background:#8b66ff33;filter:blur(5px);border-radius:50%}.cardtop{display:flex;justify-content:space-between;align-items:center;color:#c4c6df;font-size:12px}.live{color:var(--green);font-size:11px}.shield{height:150px;display:grid;place-items:center;font-size:76px;text-shadow:0 0 40px #9873ff88}.trust{font-size:23px;font-weight:850}.trustsub{color:var(--muted);font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}.stat{background:#ffffff08;border:1px solid var(--line);border-radius:13px;padding:12px}.stat b{display:block;font-size:17px}.stat span{color:var(--muted);font-size:10px}.section{padding:55px 0}.sectionhead{text-align:center;margin-bottom:28px}.kicker{color:#b89aff;text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:800}.section h2{font-size:30px;margin:5px 0}.sub{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.tile,.panel{background:linear-gradient(145deg,#17182e,#111322);border:1px solid var(--line);border-radius:18px;padding:21px}.tile .ico{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#9b72ff1b;font-size:20px;margin-bottom:14px}.tile h3{margin:0 0 5px;font-size:16px}.tile p{margin:0;color:var(--muted);font-size:12px}.tile-link{display:block;color:inherit;text-decoration:none;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s}.tile-link:hover,.tile-link:focus-visible{transform:translateY(-4px);border-color:#9b72ff88;box-shadow:0 12px 30px #0005;outline:none}.tile-link:focus-visible{outline:2px solid var(--purple);outline-offset:3px}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.rule{display:flex;gap:13px;padding:13px 0;border-bottom:1px solid var(--line)}.rule:last-child{border:0}.num{flex:0 0 27px;height:27px;border-radius:9px;background:#8e6bf22a;color:#cbbaff;display:grid;place-items:center;font-size:12px;font-weight:800}.rule b{font-size:13px}.rule p{margin:2px 0 0;color:var(--muted);font-size:12px}.fee{width:100%;border-collapse:collapse;font-size:13px}.fee th,.fee td{text-align:left;padding:13px 9px;border-bottom:1px solid var(--line)}.fee th{color:#bdb0ff;font-size:11px}.fee td:last-child{text-align:right;font-weight:800}.placeholder{color:#ffcf80;font-size:11px;margin-top:12px}.paybox{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px;border:1px solid var(--line);border-radius:14px;background:#ffffff06;margin-top:13px}.paybox b{display:block;font-size:14px}.paybox small{color:var(--muted);font-size:11px}.copy{border:1px solid #8e75ff66;background:#8e75ff1a;color:#e3d9ff;border-radius:10px;padding:9px 12px;font-weight:750;cursor:pointer;white-space:nowrap}.contact{background:linear-gradient(110deg,#39266d,#1b3765);border:1px solid #a68aff55;border-radius:22px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.contact h2{margin:0 0 5px}.contact p{margin:0;color:#d0d1e8;font-size:13px}.footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px;margin-top:55px}.footin{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.notice{font-size:11px;color:#9da0bc;margin-top:14px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#20243b;border:1px solid #7d72bd;color:white;padding:11px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:20;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#101123;padding:18px 22px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:55px;gap:30px}.hero-card{max-width:520px}.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}.section{padding:42px 0}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:15px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="#"><span class="logo">✦</span><span>MIKMAK <small>MIDDLEMAN SERVICE</small></span></a>
+<nav class="links" id="links"><a href="#services">บริการ</a><a href="#rules">กฎกลาง</a><a href="#check-rules">กฎการเช็ค</a><a href="#fees">ค่าบริการ</a><a href="#payment">ชำระเงิน</a><a href="#contact">ติดต่อ</a></nav>
+<button class="menu" onclick="document.getElementById('links').classList.toggle('open')">เมนู ☰</button>
+</div></header>
+<main>
+<section class="wrap hero">
+<div><span class="eyebrow"><i class="dot"></i> บริการตัวกลางซื้อขาย</span>
+<h1>ซื้อขายสบายใจ<br><span class="grad">มีมิกแม็กเป็นตัวกลาง</span></h1>
+<p class="lead">ช่วยเพิ่มความมั่นใจให้ทุกการซื้อขาย ด้วยขั้นตอนที่ชัดเจน ตรวจสอบได้ และมีผู้ดูแลประสานงานทั้งสองฝ่าย</p>
+<div class="actions"><a class="btn primary" href="#contact">ติดต่อแอดมิน ↗</a><a class="btn secondary" href="#rules">อ่านกฎการใช้บริการ</a></div>
+<p class="notice">เวลาท้องถิ่นประเทศไทย: <span id="clock">กำลังโหลด...</span></p>
+</div>
+<div class="hero-card"><div class="cardtop"><span>MIKMAK • SECURE DEAL</span><span class="live">● พร้อมให้บริการ*</span></div><div class="shield">🛡️</div><div class="trust">ซื้อขายอย่างมั่นใจ</div><div class="trustsub">ขั้นตอนชัดเจน • สื่อสารตรงไปตรงมา • ตรวจสอบก่อนดำเนินการ</div><div class="stats"><div class="stat"><b>ชัดเจน</b><span>ทุกขั้นตอน</span></div><div class="stat"><b>ปลอดภัย*</b><span>ตามข้อตกลง</span></div><div class="stat"><b>ดูแล</b><span>โดยแอดมิน</span></div></div></div>
+</section>
+<section class="section" id="services"><div class="wrap"><div class="sectionhead"><div class="kicker">Our services</div><h2>บริการของเรา</h2><p class="sub">ออกแบบขั้นตอนให้เข้าใจง่ายทั้งผู้ซื้อและผู้ขาย</p></div><div class="grid">
+<a class="tile tile-link" href="#contact" aria-label="ตัวกลางซื้อขาย ติดต่อแอดมิน"><div class="ico">🤝</div><h3>ตัวกลางซื้อขาย</h3><p>ช่วยประสานงานระหว่างผู้ซื้อและผู้ขายตามเงื่อนไขที่ตกลงกัน</p></a>
+<a class="tile tile-link" href="#rules" aria-label="ตรวจสอบข้อตกลง อ่านกฎการใช้บริการ"><div class="ico">📋</div><h3>ตรวจสอบข้อตกลง</h3><p>สรุปรายละเอียดสินค้า ราคา และเงื่อนไขก่อนเริ่มทำรายการ</p></a>
+<a class="tile tile-link" href="#contact" aria-label="ดูแลการประสานงาน ติดต่อแอดมิน"><div class="ico">💬</div><h3>ดูแลการประสานงาน</h3><p>ติดตามสถานะและแจ้งความคืบหน้าให้คู่ซื้อขายรับทราบ</p></a>
+</div></div></section>
+<section class="section" id="rules"><div class="wrap"><div class="sectionhead"><div class="kicker">Terms & conditions</div><h2>กฎกลาง</h2><p class="sub">โปรดอ่านกฎกลางให้ครบถ้วนก่อนเริ่มรายการ</p></div>
+<div class="panel">
+<div class="rule"><span class="num">01</span><div><b>ตั้งชื่อกลุ่มแล้วยก หักทีมที่ยก 5</b></div></div>
+<div class="rule"><span class="num">02</span><div><b>ยังไม่ได้เล่นให้โอนคืนหัก 5 (เนียนไม่คืน)</b></div></div>
+<div class="rule"><span class="num">03</span><div><b>สกอเท่าคืนได้ (ถ้าไม่แบบคืน)</b></div></div>
+<div class="rule"><span class="num">04</span><div><b>ห้ามไฟล์ดูย้อนหลังเป็นหลักเช็คเจอปรับ (ก่อนเช็คแชร์วัดจอเป็นหลักฐาน)</b></div></div>
+<div class="rule"><span class="num">05</span><div><b>ย้อน ไม่ครบหัก 2 ไม่มีย้อนปรับแพ้</b></div></div>
+<div class="rule"><span class="num">06</span><div><b>ค้างย้อน ไม่ส่ง 30 นาทีปรับแพ้</b></div></div>
+<div class="rule"><span class="num">07</span><div><b>ช็อตปกติไม่ปรับ</b></div></div>
+<div class="rule"><span class="num">08</span><div><b>ไม่รับกฎเหลี่ยม (ตัวเล็กก็ไม่รับ ถ้าอ่านออก=บับ)</b></div></div>
+<div class="rule"><span class="num">09</span><div><b>ค้านได้มากสุด 3 เรื่องละ 30 นาที (ค้านซ้อนค้านไม่ได้)</b></div></div>
+<div class="rule"><span class="num">★</span><div><b>สร้างผิดไม่หักทุกกรณี ถ้าเล่นไปแล้วมันสกอร์ตามปกติ</b></div></div>
+<div class="rule"><span class="num">★</span><div><b>หลังจบเกม 3 นาที ไม่มีค้าน โอนให้อีกฝ่ายทันที</b></div></div>
+<div class="rule"><span class="num">✦</span><div><b>ไม่รับกฎโฮ</b></div></div>
+</div></div></section>
+<section class="section" id="check-rules"><div class="wrap"><div class="sectionhead"><div class="kicker">Check rules</div><h2>กฎการเช็ค</h2><p class="sub">กติกาการเช็คตามรายการที่แจ้งไว้</p></div><div class="panel">
+<div class="rule"><span class="num">01</span><div><b>คนค้านเริ่มโทร คนโดนเช็คต้องเข้าสายแชร์จอภายใน 2 นาที มิฉะนั้นปรับแพ้</b></div></div>
+<div class="rule"><span class="num">02</span><div><b>ห้ามเปลี่ยนชื่อไฟล์ Data: android</b></div></div>
+<div class="rule"><span class="num">03</span><div><b>คนเช็คต้องอัดคลิปตั้งแต่เริ่ม–จบ (เน้นแค่ช่วงสำคัญก็ได้ ไม่บังคับ)</b></div></div>
+<div class="rule"><span class="num">04</span><div><b>คนค้านเช็คเสร็จให้แจ้งปิดจอลงกลุ่มเท่านั้น!!</b></div></div>
+<div class="rule"><span class="num">05</span><div><b>จอหลุดได้ไม่เกิน 2 นาที คนเช็คต้องมีคลิปเต็ม</b></div></div>
+<div class="rule"><span class="num">06</span><div><b>จอดับ จอดำ จอค้าง แจ้งลงกลุ่ม ไม่พิมพ์เตือน (1v1)/ไม่แท็กตาม (234) = ไม่ปรับ</b></div></div>
+<div class="rule"><span class="num">07</span><div><b>เช็คในสายเท่านั้น สายมีปัญหาย้ายไปดิส (มีหลักฐานว่าสายมีปัญหา)</b></div></div>
+<div class="rule"><span class="num">08</span><div><b>ด่า/ชวนคุยนอกเรื่อง = ไม่เช็คแล้ว</b></div></div>
+<div class="rule"><span class="num">09</span><div><b>เช็คครบ 30 นาที ปิดจอเองได้เลย</b></div></div>
+<div class="rule"><span class="num">10</span><div><b>เจอไฟล์ปรับ/ค้างในไฟล์เปล่า ไม่ปรับ</b></div></div>
+<div class="rule"><span class="num">11</span><div><b>สั่งให้ทำตามแล้วไม่ทำตาม นับตั้งแต่เริ่มพิมพ์ในกลุ่มให้ทำตาม (แท็กรายบุคคล) ไม่ทำตาม 4 นาที ก็ปรับ (พิมพ์ให้ชัดเจนเข้าใจได้) แต่ไม่ใช่คนเช็คจะเช็คไปเรื่อยและไม่เกี่ยว จะไม่ทำการนับอยู่ที่เรื่องที่สั่ง</b></div></div>
+<div class="rule"><span class="num">12</span><div><b>เช็คได้รอบเดียว (7 วัน)/เช็คได้ 2 ครั้ง กลางเกม หลังจบเกม</b></div></div>
+<div class="rule"><span class="num">13</span><div><b>ตอนเริ่มโทรแล้วให้แชร์จอทุกคน ห้ามโดนเหลี่ยม</b></div></div>
+<div class="rule"><span class="num">14</span><div><b>ไม่ได้บอกปิดจอในแชทอย่าปิด</b></div></div>
+<div class="rule"><span class="num">15</span><div><b>ไม่ได้บอกให้ออกจากสายในแชทอย่าออก</b></div></div>
+<div class="rule"><span class="num">16</span><div><b>โดนแท็กตามแล้วรีบแชร์จอใหม่</b></div></div>
+<div class="rule"><span class="num">17</span><div><b>เวลาโดนเช็ค อย่าปิดจอหรืออัปเดต/ลบ/โหลด (เน้นหลักฐานไว้ก่อน) หรืออะไรที่ทำแล้วอันหาย ไม่งั้นปรับคนโดนเช็คหมด หากลบไปแล้วต้องกู้กลับมาได้ไม่งั้นปรับ!</b></div></div>
+<div class="rule"><span class="num">18</span><div><b>โหมดตามอดอย่าไปกด ให้กลับเข้าอายุภายใน 6 นาทีจะปรับ &gt; นับตามแท็กตาม (ถ้ามีหลักฐานว่าค้างอยู่ทำไรไม่ได้จนจบการเช็คไม่ปรับ)</b></div></div>
+<div class="rule"><span class="num">19</span><div><b>VPN ไฟล์ ปรับ // MDM เครื่องผ่อนไม่ปรับ</b></div></div>
+<div class="rule"><span class="num">20</span><div><b>เสียงในสายปกติมันไม่มีจะไม่ถูกนับ จึงต้องบันทึกการพิมพ์เป็นหลักฐานที่จับต้องได้</b></div></div>
+<div class="rule"><span class="num">21</span><div><b>แชร์จอแต่ค้างไว้หน้าโทรไม่ปรับ ยกเว้นจะแท็กตามไปทำตามที่ [ข้อความส่วนนี้ถูกบังในภาพ] ถ้าแท็กบอกแชร์จอก็ไม่ปรับเพราะเขาแชร์แต่ยังหน้าโทร</b></div></div>
+<p class="notice">หมายเหตุ: ข้อ 21 มีข้อความบางส่วนถูกไอคอนบังในภาพต้นฉบับ จึงคงเฉพาะข้อความที่อ่านได้</p>
+</div></div></section>
+<section class="section" id="fees"><div class="wrap"><div class="sectionhead"><div class="kicker">Fees & service</div><h2>ค่าธรรมเนียมและค่าบริการ</h2><p class="sub">ค่าบริการพื้นฐาน 5 บาททุกรายการ พร้อมค่าธรรมเนียมตามช่วงจำนวน</p></div><div class="panel"><table class="fee"><thead><tr><th>จำนวน</th><th style="text-align:right">ค่าธรรมเนียม</th></tr></thead><tbody><tr><td>ค่าบริการพื้นฐาน (ทุกรายการ)</td><td>5 บาท</td></tr><tr><td>1–10</td><td>ฟรี</td></tr><tr><td>11–35</td><td>1 บาท</td></tr><tr><td>36–70</td><td>2 บาท</td></tr><tr><td>71–100</td><td>3 บาท</td></tr><tr><td>101–200</td><td>4 บาท</td></tr></tbody></table><p class="notice">ค่าบริการพื้นฐาน 5 บาท คิดเพิ่มจากค่าธรรมเนียมตามช่วงจำนวน</p></div></div></section>
+<section class="section" id="payment"><div class="wrap"><div class="sectionhead"><div class="kicker">Payment channels</div><h2>ช่องทางชำระเงิน</h2><p class="sub">ตรวจสอบชื่อบัญชีและข้อมูลกับแอดมินก่อนโอนทุกครั้ง</p></div><div class="panel">
+<div class="paybox"><div><b>ธนาคารกสิกรไทย (K+)</b><small>เลขบัญชี: 229-1-42240-6</small><br><small>ชื่อบัญชี: กรุณาตรวจสอบกับแอดมิน</small></div><button class="copy" onclick="copyText('229-1-42240-6')">📋</button></div>
+<div class="paybox"><div><b>วอลเล็ต / พร้อมเพย์</b><small>หมายเลข: 0950499962</small><br><small>ชื่อผู้รับ: กรุณาตรวจสอบกับแอดมิน</small></div><button class="copy" onclick="copyText('0950499962')">📋</button></div>
+<p class="notice">โปรดตรวจสอบชื่อผู้รับและยืนยันข้อมูลกับแอดมินก่อนโอนทุกครั้ง</p></div></div></section>
+<section class="section" id="contact"><div class="wrap"><div class="contact"><div><h2>พร้อมเริ่มรายการแล้วหรือยัง?</h2><p>ติดต่อแอดมินมิกแม็กเพื่อสอบถามขั้นตอนและยืนยันค่าบริการ</p></div><a class="btn primary" href="https://www.facebook.com/share/1A8dZJWvu9/?mibextid=wwXIfr" target="_blank" rel="noopener">ติดต่อแอดมินผ่าน Facebook ↗</a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footin"><span>© 2026 MIKMAK MIDDLEMAN. All rights reserved.</span><span>เว็บกลาง มิกแม็ก • โปรดตรวจสอบข้อมูลก่อนทำธุรกรรม</span></div></footer>
+<div class="toast" id="toast"></div>
+<script>
+async function copyText(value){
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(value);
+    } else {
+      const field = document.createElement('textarea');
+      field.value = value;
+      field.setAttribute('readonly', '');
+      field.style.position = 'fixed';
+      field.style.opacity = '0';
+      field.style.pointerEvents = 'none';
+      document.body.appendChild(field);
+      field.select();
+      field.setSelectionRange(0, field.value.length);
+      const copied = document.execCommand('copy');
+      document.body.removeChild(field);
+      if (!copied) throw new Error('copy command failed');
+    }
+    toast('คัดลอกแล้ว: ' + value);
+  } catch (error) {
+    toast('คัดลอกไม่สำเร็จ กรุณากดค้างที่หมายเลขเพื่อคัดลอก');
+  }
+}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2400)}
+function tick(){document.getElementById('clock').textContent=new Intl.DateTimeFormat('th-TH',{timeZone:'Asia/Bangkok',dateStyle:'medium',timeStyle:'medium'}).format(new Date())}
+tick();setInterval(tick,1000);
+</script>
+</body></html>
